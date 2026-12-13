@@ -1,0 +1,26 @@
+[
+    {
+        "Project_ID": "PRJ001",
+        "Project_Name": "Sales Dashboard",
+        "Description": "Business insight",
+        "Assigned_Employee_ID": "EMP001",
+        "Deadline": "2027-01-15",
+        "Status": "Pending"
+    },
+    {
+        "Project_ID": "PRJ002",
+        "Project_Name": "Customer Data Analysis",
+        "Description": "Analyze customer sales trends",
+        "Assigned_Employee_ID": "EMP001",
+        "Deadline": "2027-01-15",
+        "Status": "Pending"
+    },
+    {
+        "Project_ID": "PRJ003",
+        "Project_Name": "Python Automation",
+        "Description": "Automation training",
+        "Assigned_Employee_ID": "EMP002",
+        "Deadline": "2027-01-15",
+        "Status": "Completed"
+    }
+]
